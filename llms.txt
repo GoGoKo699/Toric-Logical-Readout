@@ -1,0 +1,14 @@
+# Reading a toric logical bit with weak detectors
+
+How much local processing rescues a logical loop when the final detectors are barely better than guessing?
+
+On a torus of side L, the decisive scale is detector contrast η times one plus the local circuit depth d. At a sufficiently small value the best bias over guessing is exponentially small. At a sufficiently large value the best error becomes exponentially small, with exponent of order η²L(d+1). A ground state with a fixed second logical sign is supplied. Each output is read once with independent assignment noise. Intermediate gates are ideal and the measurement consumes the state. The order bounds leave the constant-sized crossover open.
+
+- Story and worked regime — README.md
+- Precise theorem and assumptions — science/model.md
+- Construction, converse and mathematical dependencies — science/result.md
+- Literature and limits of comparison — references/README.md and references/sources.json
+- Study route — learning/BRIDGE.md and learning/MILESTONES.md
+- Reproduction — verification/README.md and verify.py
+
+The checks differentiate exact binomial probabilities and enumerate 512 flat strings on a three-by-three torus.
