@@ -1,0 +1,39 @@
+[
+  {
+    "id": "Dennis2002",
+    "author": "Eric Dennis, Alexei Kitaev, Andrew Landahl and John Preskill",
+    "title": "Topological quantum memory",
+    "url": "https://arxiv.org/abs/quant-ph/0110143",
+    "role": "Section V develops the minimum-weight chain argument. We use it after a reversible reduction to a coarse torus, where detector errors create the effective defect chains."
+  },
+  {
+    "id": "PolyanskiyWu2015",
+    "author": "Yury Polyanskiy and Yihong Wu",
+    "title": "Strong data-processing inequalities for channels and Bayesian networks",
+    "url": "https://arxiv.org/abs/1508.06025",
+    "role": "The less-noisy order compares a classical channel with an erasure channel. The special binary comparison is proved in the account and applied after ideal quantum readout, allowing correlations of the ideal bits."
+  },
+  {
+    "id": "Watrous2018",
+    "title": "The Theory of Quantum Information",
+    "author": "John Watrous",
+    "year": 2018,
+    "chapter": 3,
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf"
+  },
+  {
+    "title": "Topological-Communication-Cost",
+    "url": "https://github.com/GoGoKo699/Topological-Communication-Cost",
+    "role": "uses local patch processing and repeated reports for physical state preparation. Here the input is already in the ground space. Only one terminal detector layer is available and just one logical sign must survive."
+  },
+  {
+    "title": "Quantum-Local-Syndrome-Compression",
+    "url": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression",
+    "role": "retrieves an entire sparse syndrome. Both signs in our test have precisely the same stabilizer syndrome."
+  },
+  {
+    "title": "Noisy-Readout-Depth",
+    "url": "https://github.com/GoGoKo699/Noisy-Readout-Depth",
+    "role": "bounds phase information for sensing probes. In this case it is the topology of the supports that controls the answer."
+  }
+]
