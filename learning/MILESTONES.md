@@ -73,3 +73,7 @@ Follow [the proof](../science/result.md) in the order below. Use [the finite che
 **M30 · Which depths are useful?** Put the two bias and error regimes together and identify the unresolved crossover constants.
 
 [Return to the question](../README.md)
+
+## Applying the final milestone to [logical y with weak detectors](../science/weak-logical-y.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) (Cambridge, 2018) for the operational meaning of trace distance and fidelity. Identify the light cone of a short logical perturbation and distinguish detector bias from detector fidelity. Compare your calculation with the [finite check](../verification/check_weak_logical_y.py).
