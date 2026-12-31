@@ -8,6 +8,10 @@ For detector contrast L to the power −1/3, reliable readout needs and admits d
 
 A ground state with a fixed second logical sign is supplied. Each output is read once with independent assignment noise. Intermediate gates are ideal and the measurement consumes the state. The order bounds leave the constant-sized crossover open.
 
+## [Logical Y with weak detectors](science/weak-logical-y.md)
+
+At detector bias η tending to zero with Lη diverging, the optimal depth for success 3/4 has order 1/η. Four single flips defeat the direct diagonal pattern. The [joint analysis](science/weak-logical-y.md) connects this model with [Quantum-Logical-Y-Readout](https://github.com/GoGoKo699/Quantum-Logical-Y-Readout).
+
 ## Read and check
 
 Start with [the physical model and theorem](science/model.md) or go directly to [the proof](science/result.md). The [source comparison](references/README.md) identifies the inherited tools. For a guided route, use [the learning bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md).
